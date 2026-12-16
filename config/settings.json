@@ -1,0 +1,10 @@
+{
+  "business_name": "Apex POS",
+  "database_path": "database/apex_pos.db",
+  "language": "es",
+  "theme": "light",
+  "ticket_size": "80",
+  "backup_path": "backups",
+  "iva_enabled": true,
+  "iva_rate": 16.0
+}

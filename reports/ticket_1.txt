@@ -1,0 +1,16 @@
+Apex POS
+Folio: V-000001
+Fecha: 27/09/2026
+Hora: 12:24:15
+Cajero: admin
+
+Productos:
+- 1 x4.0 Pieza $100.00
+
+Subtotal: $400.00
+Descuento: $5.00
+IVA: $0.00
+Total: $395.00
+Método de pago: efectivo
+Importe recibido: $1000.00
+Cambio: $605.00

@@ -1,0 +1,14 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+.env
+data/
+*PROMPT*
+*Prompt*
+*ERRORES*
+*errores*
+Apex POSv0.5.7 .md
+fase1pos.md
